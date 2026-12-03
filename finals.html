@@ -1,0 +1,418 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Joshua's Personal Website</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #808000;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: #556B2F;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+.profile {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.motto {
+    font-style: italic;
+    color: #ddd;
+}
+
+nav {
+    background-color: #3B4D25;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+select {
+    padding: 12px;
+    width: 90%;
+    max-width: 350px;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+section {
+    background-color: transparent;
+    margin: 20px auto;
+    padding: 25px;
+    width: 90%;
+    max-width: 850px;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+h2 {
+    color: #F0E68C;
+    border-bottom: none;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #F5F5DC;
+}
+
+p {
+    line-height: 1.7;
+}
+
+.card {
+    background-color: transparent;
+    padding: 15px;
+    border-radius: 0;
+    margin: 12px 0;
+}
+
+.skill {
+    margin: 20px 0;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.contact a {
+    color: #F0E68C;
+    text-decoration: none;
+}
+
+footer {
+    background-color: #3B4D25;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 500px) {
+    section {
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header id="home">
+    <img src="prof.jpeg" class="profile" alt="My Profile Picture">
+
+    <h1>Joshua G. Pauyo</h1>
+    <p>BSIT - 1C | Personal Website</p>
+
+    <p class="motto">
+        "Do it lazy, do it unmotivated, just do it."
+    </p>
+
+    <h3 style="color:white;">Welcome to my Personal Website!</h3>
+
+    <p>
+        Hello! I am Joshua G. Pauyo.
+        Welcome to my personal website.
+        Here, you can get to know more about me,
+        my hobbies, memories, achievements, and dreams.
+    </p>
+</header>
+
+<nav>
+    <select id="pilian">
+        <option value="">Get to know me</option>
+        <option value="home">Home</option>
+        <option value="about">About Me</option>
+        <option value="hobbies">Hobbies and Interests</option>
+        <option value="memories">Unforgettable Memories</option>
+        <option value="achievements">Achievements</option>
+        <option value="skills">Skills and Talents</option>
+        <option value="dreams">Dreams and Future Goals</option>
+        <option value="gallery">Photo Gallery</option>
+        <option value="contact">Contact Me</option>
+    </select>
+</nav>
+
+<section id="about">
+    <h2> About Me</h2>
+
+    <p>
+        Hello! My name is Joshua G. Pauyo.
+        I am 18 years old and I live in
+        Ilayang Iyam, Lucena City.
+    </p>
+
+    <p>
+        I cannot really describe my personality
+        because it depends on the person I am with.
+        I value three important things in life:
+        trust, time, and respect.
+    </p>
+
+    <p>
+        I believe that being yourself is important
+        because the right people will appreciate
+        you for who you are.
+    </p>
+</section>
+
+<section id="hobbies">
+    <h2> My Hobbies and Interests</h2>
+
+    <div class="card">
+        <h3>My Hobbies</h3>
+        <p>
+            I enjoy playing basketball.
+            I am also learning how to solve
+            Rubik's cubes and play chess.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Reading</h3>
+        <p>
+            I love reading manhwa and manga.
+            I enjoy discovering different stories
+            and exploring different genres.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Music</h3>
+        <p>
+            My music taste is a mix of everything.
+            I enjoy listening to different kinds of music.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Favorite Food</h3>
+        <p>
+            Chicken, Laing, Bicol Express, and Butter Cookies.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Favorite Places</h3>
+        <p>
+            Beaches and rivers.
+            I enjoy places where I can relax
+            and appreciate nature.
+        </p>
+    </div>
+</section>
+
+<section id="memories">
+    <h2>My Unforgettable Memories</h2>
+
+    <div class="card">
+        <h3>Junior High School Ball</h3>
+        <p>
+            One of my unforgettable memories
+            was attending our Junior High School Ball.
+            It was a special experience because
+            I got to spend time with my friends
+            and create memories with them.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>My Last Birthday with Friends</h3>
+        <p>
+            Another memorable experience was
+            celebrating my last birthday with
+            my friends. It was meaningful because
+            we got to share special moments
+            before moving on to another chapter
+            of our lives.
+        </p>
+    </div>
+
+    <p>
+        Both memories are special to me because
+        they remind me of the people I shared
+        those moments with.
+    </p>
+</section>
+
+<section id="achievements">
+    <h2> My Achievements</h2>
+
+    <div class="card">
+        <h3>Building Friendships</h3>
+        <p>
+            I may not consider myself academically
+            smart, but gaining a lot of friends
+            simply by being myself is already
+            an achievement I am proud of.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Personal Achievement</h3>
+        <p>
+            Being able to connect with different
+            people and build friendships
+            is something I appreciate about myself.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2> My Skills and Talents</h2>
+
+    <p>
+        I don't really have a specific skill,
+        but I'm almost average at everything.
+    </p>
+
+    <div class="skill">
+        <h3>Communication</h3>
+        <p>
+            I can communicate and interact
+            with different kinds of people.
+        </p>
+    </div>
+
+    <div class="skill">
+        <h3>Teamwork</h3>
+        <p>
+            I can work with other people
+            and contribute to group activities.
+        </p>
+    </div>
+
+    <p>
+        I believe that skills can improve
+        through experience and practice.
+    </p>
+</section>
+
+<section id="dreams">
+    <h2>My Dreams and Future Goals</h2>
+
+    <div class="card">
+        <h3>My Biggest Dream</h3>
+        <p>
+            My biggest dream is to give my mom
+            and dad a new house and make them
+            stop working so they can enjoy life
+            without worrying about work.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Short-Term Goal</h3>
+        <p>
+            My short-term goal is to finish
+            my studies, improve my programming
+            skills, and learn new things.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>My Five-Year Goal</h3>
+        <p>
+            In the next five years, I want to
+            graduate from college, get a stable
+            job, and start saving money for
+            my parents' new house.
+        </p>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2> My Photo Gallery</h2>
+
+    <p>
+        Here are some pictures of my life,
+        friends, hobbies, and memorable experiences.
+    </p>
+
+    <div class="gallery">
+        <img src="p1.jpeg" alt="Photo 1">
+        <img src="p2.jpeg" alt="Photo 2">
+        <img src="p3.jpeg" alt="Photo 3">
+        <img src="p4.jpeg" alt="Photo 4">
+        <img src="p5.jpeg" alt="Photo 5">
+       
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2> Contact / Connect With Me</h2>
+
+    <p>
+      Here is my contact info!<3
+    </p>
+
+    <div class="card">
+        <h3>Facebook</h3>
+        <p>Joshua G. Pauyo</p>
+    </div>
+
+    <div class="card">
+        <h3>Email</h3>
+        <p>
+            <a href="mailto:pauyojoshua25@gmail.com">
+                pauyojoshua25@gmail.com
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>Joshua G. Pauyo</p>
+    <p>BSIT - 1C | Personal Website Project</p>
+    <p>Thank you for visiting my website!</p>
+</footer>
+
+<script>
+let choices = document.getElementById("pilian");
+
+choices.onchange = function() {
+    if (choices.value != "") {
+        document.getElementById(choices.value)
+        .scrollIntoView({
+            behavior: "smooth"
+        });
+    }
+};
+</script>
+
+</body>
+</html>
