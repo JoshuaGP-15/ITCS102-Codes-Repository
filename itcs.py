@@ -1,6 +1,6 @@
 while True:
-    print("\n===== MAIN MENU =====")
-    print("Options:")
+    print("\n MAIN MENU")
+    print("choices:")
     print("1. Print")
     print("2. Variables")
     print("3. Exit")
@@ -9,11 +9,10 @@ while True:
 
     if choice == "1":
         while True:
-            print("\n===== PRINT MENU =====")
+            print("\n PRINT MENU ")
             print("1. Simple Print")
-            print("2. Print Multiple Values")
-            print("3. Print with Variables")
-            print("4. Back to Main Menu")
+            print("2. Print with Variables")
+            print("3. Back to Main Menu")
 
             option = input("Choose a print type ---> ")
 
@@ -21,13 +20,13 @@ while True:
                 print("Hello World!")
 
             elif option == "2":
-                print("Hello", "World", 123)
+                name = "Joshua"
+                age = 18
+                kilog = 51.3
+
+                print("My name is", name, "my weigh is", kilog, "and i am", age)
 
             elif option == "3":
-                name = "Joshua"
-                print("My name is", name)
-
-            elif option == "4":
                 break
 
             else:
@@ -35,7 +34,7 @@ while True:
 
     elif choice == "2":
         while True:
-            print("\n===== VARIABLES MENU =====")
+            print("\n VARIABLES ")
             print("1. String")
             print("2. Integer")
             print("3. Float")
@@ -67,8 +66,7 @@ while True:
                 print("Invalid choice!")
 
     elif choice == "3":
-        print("Thank you for using the program!")
         break
 
     else:
-        print("Invalid choice! Please try again.")
+        print("Choice not found try again.")
