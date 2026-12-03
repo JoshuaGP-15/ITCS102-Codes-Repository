@@ -68,8 +68,9 @@ while True:
             else:
                 print("Invalid choice!")
 
-    elif choice == "Anong kasunod na lesson pagtapos ng variables?hahaha":
-           break 
+    elif choice == "3":
+           break
+ 
         
         
 
