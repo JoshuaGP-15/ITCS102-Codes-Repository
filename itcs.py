@@ -1,3 +1,4 @@
+
 while True:
     print("\n MAIN MENU")
     print("choices:")
@@ -20,11 +21,14 @@ while True:
                 print("Hello World!")
 
             elif option == "2":
-                name = "Joshua"
-                age = 18
-                kilog = 51.3
+                name = "Joshua G Pauyo"
+                address = "brgy.pitipiwpiwwiwiw"
+                age = "18"
+                height = "177.66"
+                weight = "54.1"
+                isaBoy = True
 
-                print("My name is", name, "my weigh is", kilog, "and i am", age)
+                print("Hi my name is", name, ",i live at", address, ",my age is", age, "and i weight", weight, "i am ", height, "tall. Am i a boy?", isaBoy)
 
             elif option == "3":
                 break
@@ -44,20 +48,24 @@ while True:
             option = input("Choose a variable type ---> ")
 
             if option == "1":
-                name = "Joshua"
+                name = "Joshua G Pauyo"
+                address = "brgy.pitipiwpiwwiwiw"
                 print("String:", name)
+                print("String:", address)
 
             elif option == "2":
-                age = 18
+                age = "18"
                 print("Integer:", age)
 
             elif option == "3":
-                price = 99.50
-                print("Float:", price)
+                height = "177.66"
+                weight = "54.1"
+                print("Float:", height)
+                print("Float:", weight)
 
             elif option == "4":
-                is_student = True
-                print("Boolean:", is_student)
+                isaBoy = True
+                print("Boolean:", isaBoy)
 
             elif option == "5":
                 break
