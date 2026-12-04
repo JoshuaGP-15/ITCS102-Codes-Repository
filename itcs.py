@@ -1,4 +1,4 @@
-
+ 
 while True:
     print("\n MAIN MENU")
     print("choices:")
