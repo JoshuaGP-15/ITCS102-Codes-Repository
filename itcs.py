@@ -1,9 +1,11 @@
+
 while True:
     print("\n MAIN MENU")
     print("choices:")
     print("1. Print")
     print("2. Variables")
-    print("3. Exit")
+    print("3. Input")
+    print("4. Exit")
 
     choice = input("Enter your choice ---> ")
 
@@ -69,13 +71,13 @@ while True:
                 name = "Joshua"
 
                 print('name = "Joshua"')
-                print("result")
+                print("Output:")
                 print(name)
 
             elif option == "2":
                 print("\n INTEGER ")
                 print("Integer is use for whole numbers.")
-                print("It don't have a decimal numbers.")
+                print("It don't have decimal numbers.")
                 print("\nExample:")
 
                 age = 18
@@ -115,8 +117,79 @@ while True:
                 print("Invalid choice!")
 
     elif choice == "3":
+        while True:
+            print("\n INPUT MENU ")
+            print("Inputs lets you decide what to put it can be a number,text, decimals and if its true or false")
+            print("1. Input String")
+            print("2. Input Integer")
+            print("3. Input Float")
+            print("4. Input Boolean")
+            print("5. Back to Main Menu")
+
+            option = input("Choose an input type ---> ")
+
+            if option == "1":
+                print("\n INPUT STRING ")
+                print("String input is use to get text from the user.")
+                print("You can use input() to ask the user.")
+                print("\nExample:")
+
+                print('name = input("Enter your name ---> ")')
+
+                name = input("Enter your name ---> ")
+
+                print("\nOutput:")
+                print("Hello", name)
+
+            elif option == "2":
+                print("\n INPUT INTEGER ")
+                print("Integer input is use to get whole numbers.")
+                print("Use int() to convert the input into an integer.")
+                print("\nExample:")
+
+                print('age = int(input("Enter your age ---> "))')
+
+                age = int(input("Enter your age ---> "))
+
+                print("\nOutput:")
+                print("Your age is", age)
+
+            elif option == "3":
+                print("\n INPUT FLOAT ")
+                print("Float input is use to get numbers with decimal.")
+                print("Use float() to convert the input into a float.")
+                print("\nExample:")
+
+                print('price = float(input("Enter the price ---> "))')
+
+                price = float(input("Enter the price ---> "))
+
+                print("\nOutput:")
+                print("The price is", price)
+
+            elif option == "4":
+                print("\n INPUT BOOLEAN ")
+                print("Boolean input is use to get True or False.")
+                print("Use bool() to convert a value into Boolean.")
+                print("\nExample:")
+
+                print('answer = bool(eval(input("Enter True or False ---> ")))')
+
+                answer = bool(eval(input("Enter True or False ---> ")))
+
+                print("\nOutput:")
+                print("Your answer is", answer)
+
+            elif option == "5":
+                break
+
+            else:
+                print("Invalid choice!")
+
+    elif choice == "4":
         print("Thank you for using this program!")
         break
 
     else:
         print("Choice not found try again.")
+        
