@@ -7,7 +7,7 @@ while True:
     print("3. Input")
     print("4. Exit")
 
-    choice = input("Enter your choice ---> ")
+    choice = input("Enter your choice > ")
 
     if choice == "1":
         while True:
@@ -126,7 +126,7 @@ while True:
             print("4. Input Boolean")
             print("5. Back to Main Menu")
 
-            option = input("Choose an input type ---> ")
+            option = input("Choose an input type --> ")
 
             if option == "1":
                 print("\n INPUT STRING ")
@@ -134,7 +134,7 @@ while True:
                 print("You can use input() to ask the user.")
                 print("\nExample:")
 
-                print('name = input("Enter your name ---> ")')
+                print('name = input("Enter your name --> ")')
 
                 name = input("Enter your name ---> ")
 
@@ -147,7 +147,7 @@ while True:
                 print("Use int() to convert the input into an integer.")
                 print("\nExample:")
 
-                print('age = int(input("Enter your age ---> "))')
+                print('age = int(input("Enter your age: "))')
 
                 age = int(input("Enter your age ---> "))
 
@@ -160,9 +160,9 @@ while True:
                 print("Use float() to convert the input into a float.")
                 print("\nExample:")
 
-                print('price = float(input("Enter the price ---> "))')
+                print('price = float(input("Enter the price: "))')
 
-                price = float(input("Enter the price ---> "))
+                price = float(input("Enter the price-> "))
 
                 print("\nOutput:")
                 print("The price is", price)
@@ -173,7 +173,7 @@ while True:
                 print("Use bool() to convert a value into Boolean.")
                 print("\nExample:")
 
-                print('answer = bool(eval(input("Enter True or False ---> ")))')
+                print('answer = bool(eval(input("Enter True or False ---> )))')
 
                 answer = bool(eval(input("Enter True or False ---> ")))
 
