@@ -1,11 +1,12 @@
- 
+
 while True:
     print("\n MAIN MENU")
     print("choices:")
     print("1. Print")
     print("2. Variables")
     print("3. Input")
-    print("4. Exit")
+    print("4. Arithmetic Operators")
+    print("5. Exit")
 
     choice = input("Enter your choice > ")
 
@@ -119,7 +120,7 @@ while True:
     elif choice == "3":
         while True:
             print("\n INPUT MENU ")
-            print("Inputs lets you decide what to put it can be a number,text, decimals and if its true or false")
+            print("Inputs lets you decide what to put.")
             print("1. Input String")
             print("2. Input Integer")
             print("3. Input Float")
@@ -170,12 +171,14 @@ while True:
             elif option == "4":
                 print("\n INPUT BOOLEAN ")
                 print("Boolean input is use to get True or False.")
-                print("Use bool() to convert a value into Boolean.")
+                print("Use True or False directly.")
                 print("\nExample:")
 
-                print('answer = bool(eval(input("Enter True or False ---> )))')
+                print('answer = input("Enter True or False ---> ")')
+                print('answer = answer == "True"')
 
-                answer = bool(eval(input("Enter True or False ---> ")))
+                answer = input("Enter True or False ---> ")
+                answer = answer == "True"
 
                 print("\nOutput:")
                 print("Your answer is", answer)
@@ -187,9 +190,105 @@ while True:
                 print("Invalid choice!")
 
     elif choice == "4":
+        while True:
+            print("\n ARITHMETIC OPERATORS ")
+            print("1. Addition (+)")
+            print("2. Subtraction (-)")
+            print("3. Multiplication (*)")
+            print("4. Division (/)")
+            print("5. Modulus (%)")
+            print("6. Exponentiation (**)")
+            print("7. Floor Division (//)")
+            print("8. Back to Main Menu")
+
+            option = input("Choose an operator ---> ")
+
+            if option == "1":
+                print("\n ADDITION ")
+                print("Addition is use to add two numbers.")
+                print("\nExample:")
+                print("answer = 10 + 5")
+
+                answer = 10 + 5
+
+                print("\nOutput:")
+                print(answer)
+
+            elif option == "2":
+                print("\n SUBTRACTION ")
+                print("Subtraction is use to subtract two numbers.")
+                print("\nExample:")
+                print("answer = 10 - 5")
+
+                answer = 10 - 5
+
+                print("\nOutput:")
+                print(answer)
+
+            elif option == "3":
+                print("\n MULTIPLICATION ")
+                print("Multiplication is use to multiply two numbers.")
+                print("\nExample:")
+                print("answer = 10 * 5")
+
+                answer = 10 * 5
+
+                print("\nOutput:")
+                print(answer)
+
+            elif option == "4":
+                print("\n DIVISION ")
+                print("Division is use to divide two numbers.")
+                print("\nExample:")
+                print("answer = 10 / 5")
+
+                answer = 10 / 5
+
+                print("\nOutput:")
+                print(answer)
+
+            elif option == "5":
+                print("\n MODULUS ")
+                print("Modulus is use to get the remainder.")
+                print("\nExample:")
+                print("answer = 10 % 3")
+
+                answer = 10 % 3
+
+                print("\nOutput:")
+                print(answer)
+
+            elif option == "6":
+                print("\n EXPONENTIATION ")
+                print("Exponentiation is use to raise a number to a power.")
+                print("\nExample:")
+                print("answer = 2 ** 3")
+
+                answer = 2 ** 3
+
+                print("\nOutput:")
+                print(answer)
+
+            elif option == "7":
+                print("\n FLOOR DIVISION ")
+                print("Floor division is use to divide and round down.")
+                print("\nExample:")
+                print("answer = 10 // 3")
+
+                answer = 10 // 3
+
+                print("\nOutput:")
+                print(answer)
+
+            elif option == "8":
+                break
+
+            else:
+                print("Invalid choice!")
+
+    elif choice == "5":
         print("Thank you for using this program!")
         break
 
     else:
         print("Choice not found try again.")
-        
