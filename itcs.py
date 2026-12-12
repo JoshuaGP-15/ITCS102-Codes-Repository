@@ -284,10 +284,10 @@ while True:
                 break
 
             else:
-                print("Invalid choice!")
+                print("Invalid chce")
 
     elif choice == "5":
-        print("Thank you for using this program!")
+        print("Thank you for using my program!")
         break
 
     else:
