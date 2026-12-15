@@ -6,7 +6,8 @@ while True:
     print("2. Variables")
     print("3. Input")
     print("4. Arithmetic Operators")
-    print("5. Exit")
+    print("5. Logical Operators")
+    print("6. Exit")
 
     choice = input("Enter your choice > ")
 
@@ -287,8 +288,58 @@ while True:
                 print("Invalid chce")
 
     elif choice == "5":
+        while True:
+            print("\n LOGICAL OPERATORS ")
+            print("1. and")
+            print("2. or")
+            print("3. not")
+            print("4. Back to Main Menu")
+
+            option = input("Choose a logical operator --> ")
+
+            if option == "1":
+                print("\n and OPERATOR ")
+                print("and is use when both conditions are True.")
+                print("\nExample:")
+                print("answer = 10 > 5 and 5 > 2")
+
+                answer = 10 > 5 and 5 > 2
+
+                print("\nOutput:")
+                print(answer)
+
+            elif option == "2":
+                print("\n or OPERATOR ")
+                print("or is use when at least one condition is True.")
+                print("\nExample:")
+                print("answer = 10 < 5 or 5 > 2")
+
+                answer = 10 < 5 or 5 > 2
+
+                print("\nOutput:")
+                print(answer)
+
+            elif option == "3":
+                print("\n not OPERATOR ")
+                print("not is use to reverse the result.")
+                print("\nExample:")
+                print("answer = not (10 > 5)")
+
+                answer = not (10 > 5)
+
+                print("\nOutput:")
+                print(answer)
+
+            elif option == "4":
+                break
+
+            else:
+                print("Invalid choice!")
+
+    elif choice == "6":
         print("Thank you for using my program!")
         break
 
     else:
         print("Choice not found try again.")
+        
