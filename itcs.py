@@ -440,7 +440,8 @@ while True:
             print("\n CONDITIONAL STATEMENTS ")
             print("1. If Statement")
             print("2. If-Elif-Else Statement")
-            print("3. Back to Main Menu")
+            print("3. Nested If Statement")
+            print("4. Back to Main Menu")
 
             option = input("Choose a conditional statement ---> ")
 
@@ -493,6 +494,26 @@ else:
                 print("If none of the conditions are True, else will run.")
 
             elif option == "3":
+                print("\n NESTED IF STATEMENT ")
+                print("Nested if is an if statement inside another if statement.")
+                print("It checks another condition inside the first condition.")
+                print("\nExample from Shipping Receipt:")
+
+                print("""
+if is_international == True:
+    if is_express == True:
+        print('International Express')
+        total_cost = (base_cost * 1.40) 
+    else:
+else:        
+""")
+
+                print("Explanation:")
+                print("The first if checks if the shipping is international.")
+                print("The second if checks if it is also express.")
+                print("The second condition will only be checked if the first is True.")
+
+            elif option == "4":
                 break
 
             else:
