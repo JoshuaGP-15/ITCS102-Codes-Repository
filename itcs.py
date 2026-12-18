@@ -30,16 +30,12 @@ while True:
                 print("\nOutput:")
                 print("Hello World")
 
-                print("\n Try ")
-                message = input("Enter a message ---> ")
-                print("Output:")
-                print(message)
-
             elif option == "2":
                 print("\n PRINT WITH VARIABLES ")
                 print("Variables is like giving a name for information.")
                 print("You can use print to show the value inside the variables.")
                 print("\nExample:")
+                print('print("My name is,name,"my weigh is",kilog,"and i am,age")')
 
                 name = "Joshua"
                 age = 18
@@ -48,14 +44,6 @@ while True:
                 print('name = "Joshua"')
                 print("age = 18")
                 print("kilog = 51.3")
-
-                print("\nOutput:")
-                print("My name is", name, "my weight is", kilog, "and I am", age)
-
-                print("\n TRY IT YOURSELF ")
-                name = input("Enter your name ---> ")
-                age = int(input("Enter your age ---> "))
-                kilog = float(input("Enter your weight ---> "))
 
                 print("\nOutput:")
                 print("My name is", name, "my weight is", kilog, "and I am", age)
@@ -90,11 +78,6 @@ while True:
                 print("Output:")
                 print(name)
 
-                print("\n TRY IT YOURSELF ")
-                name = input("Enter your name ---> ")
-                print("Output:")
-                print(name)
-
             elif option == "2":
                 print("\n INTEGER ")
                 print("Integer is use for whole numbers.")
@@ -104,11 +87,6 @@ while True:
                 age = 18
 
                 print("age = 18")
-                print("Output:")
-                print(age)
-
-                print("\n TRY  ")
-                age = int(input("Enter a whole number ---> "))
                 print("Output:")
                 print(age)
 
@@ -124,11 +102,6 @@ while True:
                 print("Output:")
                 print(price)
 
-                print("\n TRY  ")
-                price = float(input("Enter a decimal number ---> "))
-                print("Output:")
-                print(price)
-
             elif option == "4":
                 print("\n BOOLEAN ")
                 print("Boolean only have two values which is True or False.")
@@ -138,12 +111,6 @@ while True:
                 is_student = True
 
                 print("is_student = True")
-                print("Output:")
-                print(is_student)
-
-                print("\n TRY  ")
-                answer = input("Are you a student? (True/False) ---> ")
-                is_student = answer == "True"
                 print("Output:")
                 print(is_student)
 
@@ -172,15 +139,9 @@ while True:
                 print("\nExample:")
 
                 print('name = input("Enter your name --> ")')
-
-                name = input("Enter your name ---> ")
-
                 print("\nOutput:")
-                print("Hello", name)
-
-                print("\n TRY  ")
-                message = input("Enter another message ---> ")
-                print("Your message is", message)
+                print("Enter your name --> Joshua")
+                print("Hello Joshua")
 
             elif option == "2":
                 print("\n INPUT INTEGER ")
@@ -189,15 +150,9 @@ while True:
                 print("\nExample:")
 
                 print('age = int(input("Enter your age: "))')
-
-                age = int(input("Enter your age ---> "))
-
                 print("\nOutput:")
-                print("Your age is", age)
-
-                print("\n TRY  ")
-                number = int(input("Enter another whole number ---> "))
-                print("Your number is", number)
+                print("Enter your age: 18")
+                print("Your age is 18")
 
             elif option == "3":
                 print("\n INPUT FLOAT ")
@@ -206,15 +161,9 @@ while True:
                 print("\nExample:")
 
                 print('price = float(input("Enter the price: "))')
-
-                price = float(input("Enter the price-> "))
-
                 print("\nOutput:")
-                print("The price is", price)
-
-                print("\n TRY ")
-                number = float(input("Enter another decimal number ---> "))
-                print("Your number is", number)
+                print("Enter the price: 99.50")
+                print("The price is 99.5")
 
             elif option == "4":
                 print("\n INPUT BOOLEAN ")
@@ -224,17 +173,9 @@ while True:
 
                 print('answer = input("Enter True or False ---> ")')
                 print('answer = answer == "True"')
-
-                answer = input("Enter True or False ---> ")
-                answer = answer == "True"
-
                 print("\nOutput:")
-                print("Your answer is", answer)
-
-                print("\n TRY ")
-                answer = input("Enter True or False ---> ")
-                answer = answer == "True"
-                print("Your answer is", answer)
+                print("Enter True or False ---> True")
+                print("Your answer is True")
 
             elif option == "5":
                 break
@@ -267,11 +208,6 @@ while True:
                 print("\nOutput:")
                 print(answer)
 
-                print("\n TRy ")
-                num1 = float(input("Enter first number ---> "))
-                num2 = float(input("Enter second number ---> "))
-                print("Answer:", num1 + num2)
-
             elif option == "2":
                 print("\n SUBTRACTION ")
                 print("Subtraction is use to subtract two numbers.")
@@ -282,11 +218,6 @@ while True:
 
                 print("\nOutput:")
                 print(answer)
-
-                print("\n TRY  ")
-                num1 = float(input("Enter first number ---> "))
-                num2 = float(input("Enter second number ---> "))
-                print("Answer:", num1 - num2)
 
             elif option == "3":
                 print("\n MULTIPLICATION ")
@@ -299,11 +230,6 @@ while True:
                 print("\nOutput:")
                 print(answer)
 
-                print("\n TRY ")
-                num1 = float(input("Enter first number ---> "))
-                num2 = float(input("Enter second number ---> "))
-                print("Answer:", num1 * num2)
-
             elif option == "4":
                 print("\n DIVISION ")
                 print("Division is use to divide two numbers.")
@@ -314,14 +240,6 @@ while True:
 
                 print("\nOutput:")
                 print(answer)
-
-                print("\n TRY  ")
-                num1 = float(input("Enter first number ---> "))
-                num2 = float(input("Enter second number ---> "))
-                if num2 != 0:
-                    print("Answer:", num1 / num2)
-                else:
-                    print("Cannot divide by zero!")
 
             elif option == "5":
                 print("\n MODULUS ")
@@ -334,14 +252,6 @@ while True:
                 print("\nOutput:")
                 print(answer)
 
-                print("\n TRY  ")
-                num1 = int(input("Enter first number ---> "))
-                num2 = int(input("Enter second number ---> "))
-                if num2 != 0:
-                    print("Answer:", num1 % num2)
-                else:
-                    print("Cannot divide by zero!")
-
             elif option == "6":
                 print("\n EXPONENTIATION ")
                 print("Exponentiation is use to raise a number to a power.")
@@ -353,11 +263,6 @@ while True:
                 print("\nOutput:")
                 print(answer)
 
-                print("\n TRY  ")
-                num1 = float(input("Enter base number ---> "))
-                num2 = float(input("Enter exponent ---> "))
-                print("Answer:", num1 ** num2)
-
             elif option == "7":
                 print("\n FLOOR DIVISION ")
                 print("Floor division is use to divide and round down.")
@@ -368,14 +273,6 @@ while True:
 
                 print("\nOutput:")
                 print(answer)
-
-                print("\n TRY  ")
-                num1 = float(input("Enter first number ---> "))
-                num2 = float(input("Enter second number ---> "))
-                if num2 != 0:
-                    print("Answer:", num1 // num2)
-                else:
-                    print("Cannot divide by zero!")
 
             elif option == "8":
                 break
@@ -397,51 +294,34 @@ while True:
                 print("\n and OPERATOR ")
                 print("and is use when both conditions are True.")
                 print("\nExample:")
-                print("answer = 10 > 5 and 5 > 2")
+                print("example = 10 > 5 and 5 > 2")
 
                 answer = 10 > 5 and 5 > 2
 
                 print("\nOutput:")
                 print(answer)
 
-                print("\n TRY ")
-                num1 = int(input("Enter first number ---> "))
-                num2 = int(input("Enter second number ---> "))
-                answer = num1 > 5 and num2 > 2
-                print("Answer:", answer)
-
             elif option == "2":
                 print("\n or OPERATOR ")
                 print("or is use when at least one condition is True.")
                 print("\nExample:")
-                print("answer = 10 < 5 or 5 > 2")
+                print("example = 10 < 5 or 5 > 2")
 
                 answer = 10 < 5 or 5 > 2
 
                 print("\nOutput:")
                 print(answer)
 
-                print("\n TRY  ")
-                num1 = int(input("Enter first number ---> "))
-                num2 = int(input("Enter second number ---> "))
-                answer = num1 < 5 or num2 > 2
-                print("Answer:", answer)
-
             elif option == "3":
                 print("\n not OPERATOR ")
                 print("not is use to reverse the result.")
                 print("\nExample:")
-                print("answer = not (10 > 5)")
+                print(" = not (10 > 5)")
 
                 answer = not (10 > 5)
 
                 print("\nOutput:")
                 print(answer)
-
-                print("\n TRY")
-                num = int(input("Enter a number ---> "))
-                answer = not (num > 5)
-                print("Answer:", answer)
 
             elif option == "4":
                 break
@@ -462,12 +342,12 @@ while True:
             option = input("Choose a list operator ---> ")
 
             if option == "1":
+                fruits = ["orange", "banana", "apple", "rambutan"]
+                jeep = ["joshua", "bobet", "kerwin", "spiderman"]
+
                 print("\n APPEND ")
                 print("Append is use to add an item at the end of a list.")
                 print("\nExample:")
-
-                fruits = ["orange", "banana", "apple", "rambutan"]
-                jeep = ["joshua", "bobet", "kerwin", "spiderman"]
 
                 print('fruits.append("mango")')
                 print('jeep.append("ironman")')
@@ -479,22 +359,13 @@ while True:
                 print(fruits)
                 print(jeep)
 
-                print("\n TRY ")
-                item = input("Enter a fruit to add ---> ")
-                fruits.append(item)
-                tao = input("add passenger --->")
-                jeep.append(tao)
-                print("Output:")
-                print(fruits)
-                print(jeep)
-
             elif option == "2":
+                fruits = ["orange", "banana", "apple", "rambutan"]
+                jeep = ["joshua", "bobet", "kerwin", "spiderman"]
+
                 print("\n INSERT ")
                 print("Insert is use to add an item at a specific position.")
                 print("\nExample:")
-
-                fruits = ["orange", "banana", "apple", "rambutan"]
-                jeep = ["joshua", "bobet", "kerwin", "spiderman"]
 
                 print('fruits.insert(1, "mango")')
                 print('jeep.insert(1, "ironman")')
@@ -506,19 +377,13 @@ while True:
                 print(fruits)
                 print(jeep)
 
-                print("\n TRY ")
-                item = input("Enter a fruit to insert ---> ")
-                fruits.insert(1, item)
-                print("Output:")
-                print(fruits)
-
             elif option == "3":
+                fruits = ["orange", "banana", "apple", "rambutan"]
+                jeep = ["joshua", "bobet", "kerwin", "spiderman"]
+
                 print("\n REMOVE ")
                 print("Remove is use to remove a specific item in a list.")
                 print("\nExample:")
-
-                fruits = ["orange", "banana", "apple", "rambutan"]
-                jeep = ["joshua", "bobet", "kerwin", "spiderman"]
 
                 print('fruits.remove("banana")')
                 print('jeep.remove("bobet")')
@@ -530,22 +395,13 @@ while True:
                 print(fruits)
                 print(jeep)
 
-                print("\n TRY ")
-                item = input("Enter a fruit to remove ---> ")
-                if item in fruits:
-                    fruits.remove(item)
-                    print("Output:")
-                    print(fruits)
-                else:
-                    print("Item not found!")
-
             elif option == "4":
+                fruits = ["orange", "banana", "apple", "rambutan"]
+                jeep = ["joshua", "bobet", "kerwin", "spiderman"]
+
                 print("\n POP ")
                 print("Pop is use to remove the last item in a list.")
                 print("\nExample:")
-
-                fruits = ["orange", "banana", "apple", "rambutan"]
-                jeep = ["joshua", "bobet", "kerwin", "spiderman"]
 
                 print("fruits.pop()")
                 print("jeep.pop()")
@@ -557,19 +413,15 @@ while True:
                 print(fruits)
                 print(jeep)
 
-                print("\n TRY ")
-                fruits = ["orange", "banana", "apple", "rambutan"]
-                fruits.pop()
-                print("Output:")
-                print(fruits)
-
             elif option == "5":
+            
+
                 print("\n LEN ")
                 print("Len is use to count the number of items in a list.")
                 print("\nExample:")
+                
 
-                fruits = ["orange", "banana", "apple", "rambutan"]
-                jeep = ["joshua", "bobet", "kerwin", "spiderman"]
+    
 
                 print("len(fruits)")
                 print("len(jeep)")
@@ -577,11 +429,6 @@ while True:
                 print("\nOutput:")
                 print(len(fruits))
                 print(len(jeep))
-
-                print("\n TRY ")
-                item = input("Enter a fruit ---> ")
-                fruits.append(item)
-                print("Number of fruits:", len(fruits))
 
             elif option == "6":
                 break
