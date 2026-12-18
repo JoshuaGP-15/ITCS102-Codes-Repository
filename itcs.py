@@ -8,7 +8,8 @@ while True:
     print("4. Arithmetic Operators")
     print("5. Logical Operators")
     print("6. Lists")
-    print("7. Exit")
+    print("7. Conditional Statements")
+    print("8. Exit")
 
     choice = input("Enter your choice > ")
 
@@ -414,14 +415,12 @@ while True:
                 print(jeep)
 
             elif option == "5":
-            
+                fruits = ["orange", "banana", "apple", "rambutan"]
+                jeep = ["joshua", "bobet", "kerwin", "spiderman"]
 
                 print("\n LEN ")
                 print("Len is use to count the number of items in a list.")
                 print("\nExample:")
-                
-
-    
 
                 print("len(fruits)")
                 print("len(jeep)")
@@ -437,6 +436,69 @@ while True:
                 print("Invalid choice!")
 
     elif choice == "7":
+        while True:
+            print("\n CONDITIONAL STATEMENTS ")
+            print("1. If Statement")
+            print("2. If-Elif-Else Statement")
+            print("3. Back to Main Menu")
+
+            option = input("Choose a conditional statement ---> ")
+
+            if option == "1":
+                print("\n IF STATEMENT ")
+                print("If statement is use to check if a condition is True.")
+                print("If the condition is True, the code inside it will run.")
+                print("\nExample from Shipping Receipt:")
+
+                print("""
+if free_shipping:
+    print('You got Free-shipping!!')
+    total_cost = 0.00
+""")
+
+                print("Explanation:")
+                print("This checks if the item qualifies for free shipping.")
+                print("If the condition is True, the shipping cost becomes 0.")
+
+            elif option == "2":
+                print("\n IF-ELIF-ELSE STATEMENT ")
+                print("If-elif-else is use to check multiple conditions.")
+                print("It checks each condition until one is True.")
+                print("\nExample from Shipping Receipt:")
+
+                print("""
+if free_shipping:
+    print('You got Free-shipping!!')
+    total_cost = 0.00
+
+elif is_international == True and is_express == True:
+    print('International Express')
+    total_cost = (base_cost * 1.40) + 50
+
+elif is_express == True or (is_international == True and weight > 20):
+    print('Express or Heavy International')
+    total_cost = (base_cost * 1.20) + 25
+
+elif weight > 30 or distance > 1000:
+    print('Oversized!')
+    total_cost = base_cost + 30
+
+else:
+    total_cost = base_cost
+""")
+
+                print("Explanation:")
+                print("The program checks the shipping conditions.")
+                print("It calculates the shipping cost depending on the conditions.")
+                print("If none of the conditions are True, else will run.")
+
+            elif option == "3":
+                break
+
+            else:
+                print("Invalid choice!")
+
+    elif choice == "8":
         print("Thank you for using my program!")
         break
 
