@@ -444,6 +444,9 @@ while True:
                 print("Len is use to count the number of items in a list.")
                 print("\nExample:")
 
+             print('fruits = ["orange", "banana", "apple", "rambutan"]')
+print('jeep = ["joshua", "bobet", "kerwin", "spiderman"]')
+
                 print("len(fruits)")
                 print("len(jeep)")
 
