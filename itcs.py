@@ -9,7 +9,8 @@ while True:
     print("5. Logical Operators")
     print("6. Lists")
     print("7. Conditional Statements")
-    print("8. Exit")
+    print("8. Loops")
+    print("9. Exit")
 
     choice = input("Enter your choice > ")
 
@@ -520,6 +521,64 @@ else:
                 print("Invalid choice!")
 
     elif choice == "8":
+        while True:
+            print("\n LOOPS MENU ")
+            print("1. For Loop")
+            print("2. While Loop")
+            print("3. Back to Main Menu")
+
+            option = input("Choose a loop type ---> ")
+
+            if option == "1":
+                print("\n FOR LOOP ")
+                print("A for loop repeats a code a specific number of times or goes through each item in a sequence.")
+                print("for starts the loop.")
+                print("i is the loop variable.")
+                print("range(5) repeats the code 5 times.")
+                print("print() displays Hello World.")
+
+                print("\nExample:")
+                print("""
+for i in range(5):
+    print("Hello World")
+""")
+
+                print("Explanation:")
+                print("The for loop repeats the code 5 times.")
+                print("The variable i represents each repetition.")
+                print("The loop automatically stops after 5 repetitions.")
+
+            elif option == "2":
+                print("\n WHILE LOOP ")
+                print("A while loop repeats a code as long as the condition is True.")
+                print("number = 1 sets the starting value.")
+                print("while number <= 5 checks if the condition is True.")
+                print("print(number) displays the number.")
+                print("number += 1 increases the number by 1.")
+                print("The loop stops when the condition becomes False.")
+
+                print("\nExample:")
+                print("""
+number = 1
+
+while number <= 5:
+    print(number)
+    number += 1
+""")
+
+                print("Explanation:")
+                print("The while loop starts with number = 1.")
+                print("It checks if the number is less than or equal to 5.")
+                print("It displays the number and increases it by 1.")
+                print("The loop stops when the number becomes greater than 5.")
+
+            elif option == "3":
+                break
+
+            else:
+                print("Invalid choice!")
+
+    elif choice == "9":
         print("Thank you for using my program!")
         break
 
