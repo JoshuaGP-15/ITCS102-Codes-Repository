@@ -7,7 +7,8 @@ while True:
     print("3. Input")
     print("4. Arithmetic Operators")
     print("5. Logical Operators")
-    print("6. Exit")
+    print("6. Lists")
+    print("7. Exit")
 
     choice = input("Enter your choice > ")
 
@@ -449,9 +450,148 @@ while True:
                 print("Invalid choice!")
 
     elif choice == "6":
+        while True:
+            print("\n LIST MENU ")
+            print("1. Append")
+            print("2. Insert")
+            print("3. Remove")
+            print("4. Pop")
+            print("5. Len")
+            print("6. Back to Main Menu")
+
+            option = input("Choose a list operator ---> ")
+
+            if option == "1":
+                print("\n APPEND ")
+                print("Append is use to add an item at the end of a list.")
+                print("\nExample:")
+
+                fruits = ["orange", "banana", "apple", "rambutan"]
+                jeep = ["joshua", "bobet", "kerwin", "spiderman"]
+
+                print('fruits.append("mango")')
+                print('jeep.append("ironman")')
+
+                fruits.append("mango")
+                jeep.append("ironman")
+
+                print("\nOutput:")
+                print(fruits)
+                print(jeep)
+
+                print("\n TRY ")
+                item = input("Enter a fruit to add ---> ")
+                fruits.append(item)
+                tao = input("add passenger --->")
+                jeep.append(tao)
+                print("Output:")
+                print(fruits)
+                print(jeep)
+
+            elif option == "2":
+                print("\n INSERT ")
+                print("Insert is use to add an item at a specific position.")
+                print("\nExample:")
+
+                fruits = ["orange", "banana", "apple", "rambutan"]
+                jeep = ["joshua", "bobet", "kerwin", "spiderman"]
+
+                print('fruits.insert(1, "mango")')
+                print('jeep.insert(1, "ironman")')
+
+                fruits.insert(1, "mango")
+                jeep.insert(1, "ironman")
+
+                print("\nOutput:")
+                print(fruits)
+                print(jeep)
+
+                print("\n TRY ")
+                item = input("Enter a fruit to insert ---> ")
+                fruits.insert(1, item)
+                print("Output:")
+                print(fruits)
+
+            elif option == "3":
+                print("\n REMOVE ")
+                print("Remove is use to remove a specific item in a list.")
+                print("\nExample:")
+
+                fruits = ["orange", "banana", "apple", "rambutan"]
+                jeep = ["joshua", "bobet", "kerwin", "spiderman"]
+
+                print('fruits.remove("banana")')
+                print('jeep.remove("bobet")')
+
+                fruits.remove("banana")
+                jeep.remove("bobet")
+
+                print("\nOutput:")
+                print(fruits)
+                print(jeep)
+
+                print("\n TRY ")
+                item = input("Enter a fruit to remove ---> ")
+                if item in fruits:
+                    fruits.remove(item)
+                    print("Output:")
+                    print(fruits)
+                else:
+                    print("Item not found!")
+
+            elif option == "4":
+                print("\n POP ")
+                print("Pop is use to remove the last item in a list.")
+                print("\nExample:")
+
+                fruits = ["orange", "banana", "apple", "rambutan"]
+                jeep = ["joshua", "bobet", "kerwin", "spiderman"]
+
+                print("fruits.pop()")
+                print("jeep.pop()")
+
+                fruits.pop()
+                jeep.pop()
+
+                print("\nOutput:")
+                print(fruits)
+                print(jeep)
+
+                print("\n TRY ")
+                fruits = ["orange", "banana", "apple", "rambutan"]
+                fruits.pop()
+                print("Output:")
+                print(fruits)
+
+            elif option == "5":
+                print("\n LEN ")
+                print("Len is use to count the number of items in a list.")
+                print("\nExample:")
+
+                fruits = ["orange", "banana", "apple", "rambutan"]
+                jeep = ["joshua", "bobet", "kerwin", "spiderman"]
+
+                print("len(fruits)")
+                print("len(jeep)")
+
+                print("\nOutput:")
+                print(len(fruits))
+                print(len(jeep))
+
+                print("\n TRY ")
+                item = input("Enter a fruit ---> ")
+                fruits.append(item)
+                print("Number of fruits:", len(fruits))
+
+            elif option == "6":
+                break
+
+            else:
+                print("Invalid choice!")
+
+    elif choice == "7":
         print("Thank you for using my program!")
         break
 
     else:
         print("Choice not found try again.")
-        
