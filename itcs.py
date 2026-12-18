@@ -1,4 +1,3 @@
-
 while True:
     print("\n MAIN MENU")
     print("choices:")
@@ -6,7 +5,7 @@ while True:
     print("2. Variables")
     print("3. Input")
     print("4. Arithmetic Operators")
-    print("5. Logical Operators")
+    print("5. logical operators")
     print("6. Lists")
     print("7. Conditional Statements")
     print("8. Loops")
@@ -19,7 +18,8 @@ while True:
             print("\n PRINT MENU ")
             print("1. Simple Print")
             print("2. Print with Variables")
-            print("3. Back to Main Menu")
+            print("3. Try mo!")
+            print("4. Back to Main Menu")
 
             option = input("Choose a print type ---> ")
 
@@ -37,7 +37,7 @@ while True:
                 print("Variables is like giving a name for information.")
                 print("You can use print to show the value inside the variables.")
                 print("\nExample:")
-                print('print("My name is,name,"my weigh is",kilog,"and i am,age")')
+                print('print("My name is",name,"my weight is",kilog,"and I am",age)')
 
                 name = "Joshua"
                 age = 18
@@ -51,6 +51,19 @@ while True:
                 print("My name is", name, "my weight is", kilog, "and I am", age)
 
             elif option == "3":
+                print("\n Try mo! ")
+                print('Write a code that prints "Hello World".')
+                answer = input("Enter your code ---> ")
+
+                if answer == 'print("Hello World")':
+                    print("\nCorrect!")
+                    print("Output:")
+                    print("Hello World")
+                else:
+                    print("Incorrect! The correct code is:")
+                    print('print("Hello World")')
+
+            elif option == "4":
                 break
 
             else:
@@ -63,7 +76,8 @@ while True:
             print("2. Integer")
             print("3. Float")
             print("4. Boolean")
-            print("5. Back to Main Menu")
+            print("5. Try mo!")
+            print("6. Back to Main Menu")
 
             option = input("Choose a variable type ---> ")
 
@@ -117,6 +131,18 @@ while True:
                 print(is_student)
 
             elif option == "5":
+                print("\n Try mo! ")
+                print('Create a string variable named name with the value "Joshua".')
+                answer = input("Enter your code ---> ")
+
+                if answer == 'name = "Joshua"':
+                    print("Correct!")
+                    print("Output:")
+                    print("Joshua")
+                else:
+                    print('Incorrect! The correct code is name = "Joshua"')
+
+            elif option == "6":
                 break
 
             else:
@@ -130,7 +156,8 @@ while True:
             print("2. Input Integer")
             print("3. Input Float")
             print("4. Input Boolean")
-            print("5. Back to Main Menu")
+            print("5. Try mo!")
+            print("6. Back to Main Menu")
 
             option = input("Choose an input type --> ")
 
@@ -139,7 +166,6 @@ while True:
                 print("String input is use to get text from the user.")
                 print("You can use input() to ask the user.")
                 print("\nExample:")
-
                 print('name = input("Enter your name --> ")')
                 print("\nOutput:")
                 print("Enter your name --> Joshua")
@@ -150,7 +176,6 @@ while True:
                 print("Integer input is use to get whole numbers.")
                 print("Use int() to convert the input into an integer.")
                 print("\nExample:")
-
                 print('age = int(input("Enter your age: "))')
                 print("\nOutput:")
                 print("Enter your age: 18")
@@ -161,7 +186,6 @@ while True:
                 print("Float input is use to get numbers with decimal.")
                 print("Use float() to convert the input into a float.")
                 print("\nExample:")
-
                 print('price = float(input("Enter the price: "))')
                 print("\nOutput:")
                 print("Enter the price: 99.50")
@@ -172,7 +196,6 @@ while True:
                 print("Boolean input is use to get True or False.")
                 print("Use True or False directly.")
                 print("\nExample:")
-
                 print('answer = input("Enter True or False ---> ")')
                 print('answer = answer == "True"')
                 print("\nOutput:")
@@ -180,6 +203,18 @@ while True:
                 print("Your answer is True")
 
             elif option == "5":
+                print("\n Try mo! ")
+                print("Create an input that asks the user for their name.")
+                answer = input("Enter your code ---> ")
+
+                if answer == 'name = input("Enter your name --> ")':
+                    print("Correct!")
+                    print("Your code will ask the user to enter their name.")
+                else:
+                    print("Incorrect!")
+                    print('Hint: name = input("Enter your name --> ")')
+
+            elif option == "6":
                 break
 
             else:
@@ -195,7 +230,8 @@ while True:
             print("5. Modulus (%)")
             print("6. Exponentiation (**)")
             print("7. Floor Division (//)")
-            print("8. Back to Main Menu")
+            print("8. Try mo!")
+            print("9. Back to Main Menu")
 
             option = input("Choose an operator ---> ")
 
@@ -298,14 +334,27 @@ while True:
                 print(a // b)
 
             elif option == "8":
+                print("\n Try mo! ")
+                print("Write a code that adds 15 and 5.")
+                answer = input("Enter your code ---> ")
+
+                if answer == "print(15 + 5)":
+                    print("Correct!")
+                    print("Output:")
+                    print(15 + 5)
+                else:
+                    print("Incorrect!")
+                    print("Hint: print(15 + 5)")
+
+            elif option == "9":
                 break
 
             else:
-                print("Invalid chce")
+                print("Invalid choice!")
 
     elif choice == "5":
         while True:
-            print("\n LOGICAL OPERATORS ")
+            print("\n logical operators ")
             print("1. and")
             print("2. or")
             print("3. not")
@@ -339,7 +388,7 @@ while True:
                 print("\n not OPERATOR ")
                 print("not is use to reverse the result.")
                 print("\nExample:")
-                print(" = not (10 > 5)")
+                print("answer = not (10 > 5)")
 
                 answer = not (10 > 5)
 
@@ -360,7 +409,8 @@ while True:
             print("3. Remove")
             print("4. Pop")
             print("5. Len")
-            print("6. Back to Main Menu")
+            print("6. Try mo!")
+            print("7. Back to Main Menu")
 
             option = input("Choose a list operator ---> ")
 
@@ -371,7 +421,6 @@ while True:
                 print("\n APPEND ")
                 print("Append is use to add an item at the end of a list.")
                 print("\nExample:")
-
                 print('fruits.append("mango")')
                 print('jeep.append("ironman")')
 
@@ -389,7 +438,6 @@ while True:
                 print("\n INSERT ")
                 print("Insert is use to add an item at a specific position.")
                 print("\nExample:")
-
                 print('fruits.insert(1, "mango")')
                 print('jeep.insert(1, "ironman")')
 
@@ -407,7 +455,6 @@ while True:
                 print("\n REMOVE ")
                 print("Remove is use to remove a specific item in a list.")
                 print("\nExample:")
-
                 print('fruits.remove("banana")')
                 print('jeep.remove("bobet")')
 
@@ -425,7 +472,6 @@ while True:
                 print("\n POP ")
                 print("Pop is use to remove the last item in a list.")
                 print("\nExample:")
-
                 print("fruits.pop()")
                 print("jeep.pop()")
 
@@ -443,10 +489,8 @@ while True:
                 print("\n LEN ")
                 print("Len is use to count the number of items in a list.")
                 print("\nExample:")
-
-             print('fruits = ["orange", "banana", "apple", "rambutan"]')
-print('jeep = ["joshua", "bobet", "kerwin", "spiderman"]')
-
+                print('fruits = ["orange", "banana", "apple", "rambutan"]')
+                print('jeep = ["joshua", "bobet", "kerwin", "spiderman"]')
                 print("len(fruits)")
                 print("len(jeep)")
 
@@ -455,6 +499,21 @@ print('jeep = ["joshua", "bobet", "kerwin", "spiderman"]')
                 print(len(jeep))
 
             elif option == "6":
+                print("\n Try mo! ")
+                print("Write a code that adds mango to the fruits list.")
+                answer = input("Enter your code ---> ")
+
+                if answer == 'fruits.append("mango")':
+                    fruits = ["orange", "banana", "apple", "rambutan"]
+                    fruits.append("mango")
+                    print("Correct!")
+                    print("Output:")
+                    print(fruits)
+                else:
+                    print("Incorrect!")
+                    print('Hint: fruits.append("mango")')
+
+            elif option == "7":
                 break
 
             else:
@@ -466,7 +525,8 @@ print('jeep = ["joshua", "bobet", "kerwin", "spiderman"]')
             print("1. If Statement")
             print("2. If-Elif-Else Statement")
             print("3. Nested If Statement")
-            print("4. Back to Main Menu")
+            print("4. Try mo!")
+            print("5. Back to Main Menu")
 
             option = input("Choose a conditional statement ---> ")
 
@@ -528,9 +588,11 @@ else:
 if is_international == True:
     if is_express == True:
         print('International Express')
-        total_cost = (base_cost * 1.40) 
+        total_cost = (base_cost * 1.40)
     else:
-else:        
+        print('International Standard')
+else:
+    print('Local Shipping')
 """)
 
                 print("Explanation:")
@@ -539,6 +601,19 @@ else:
                 print("The second condition will only be checked if the first is True.")
 
             elif option == "4":
+                print("\n Try mo! ")
+                print("Write an if statement that checks if 10 is greater than 5.")
+                answer = input("Enter your code ---> ")
+
+                if answer == "if 10 > 5:":
+                    print("Correct!")
+                    print("The condition is True.")
+                    print("The code inside the if statement will run.")
+                else:
+                    print("Incorrect!")
+                    print("Hint: if 10 > 5:")
+
+            elif option == "5":
                 break
 
             else:
@@ -549,7 +624,8 @@ else:
             print("\n LOOPS MENU ")
             print("1. For Loop")
             print("2. While Loop")
-            print("3. Back to Main Menu")
+            print("3. Try mo!")
+            print("4. Back to Main Menu")
 
             option = input("Choose a loop type ---> ")
 
@@ -597,6 +673,20 @@ while number <= 5:
                 print("The loop stops when the number becomes greater than 5.")
 
             elif option == "3":
+                print("\n Try mo! ")
+                print("Write a for loop that repeats Hello World 5 times.")
+                answer = input("Enter your code ---> ")
+
+                if answer == "for i in range(5):":
+                    print("Correct!")
+                    print("You have written the first line of a for loop.")
+                    print("The loop needs an indented print statement:")
+                    print('    print("Hello World")')
+                else:
+                    print("Incorrect!")
+                    print("Hint: for i in range(5):")
+
+            elif option == "4":
                 break
 
             else:
