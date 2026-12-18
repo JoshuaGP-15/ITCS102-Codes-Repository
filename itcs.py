@@ -203,78 +203,99 @@ while True:
                 print("\n ADDITION ")
                 print("Addition is use to add two numbers.")
                 print("\nExample:")
-                print("answer = 10 + 5")
+                print("a = 10")
+                print("b = 3")
+                print("print(a + b)")
 
-                answer = 10 + 5
+                a = 10
+                b = 3
 
                 print("\nOutput:")
-                print(answer)
+                print(a + b)
 
             elif option == "2":
                 print("\n SUBTRACTION ")
                 print("Subtraction is use to subtract two numbers.")
                 print("\nExample:")
-                print("answer = 10 - 5")
+                print("a = 10")
+                print("b = 3")
+                print("print(a - b)")
 
-                answer = 10 - 5
+                a = 10
+                b = 3
 
                 print("\nOutput:")
-                print(answer)
+                print(a - b)
 
             elif option == "3":
                 print("\n MULTIPLICATION ")
                 print("Multiplication is use to multiply two numbers.")
                 print("\nExample:")
-                print("answer = 10 * 5")
+                print("a = 10")
+                print("b = 3")
+                print("print(a * b)")
 
-                answer = 10 * 5
+                a = 10
+                b = 3
 
                 print("\nOutput:")
-                print(answer)
+                print(a * b)
 
             elif option == "4":
                 print("\n DIVISION ")
                 print("Division is use to divide two numbers.")
                 print("\nExample:")
-                print("answer = 10 / 5")
+                print("a = 10")
+                print("b = 3")
+                print("print(a / b)")
 
-                answer = 10 / 5
+                a = 10
+                b = 3
 
                 print("\nOutput:")
-                print(answer)
+                print(a / b)
 
             elif option == "5":
                 print("\n MODULUS ")
                 print("Modulus is use to get the remainder.")
                 print("\nExample:")
-                print("answer = 10 % 3")
+                print("a = 10")
+                print("b = 3")
+                print("print(a % b)")
 
-                answer = 10 % 3
+                a = 10
+                b = 3
 
                 print("\nOutput:")
-                print(answer)
+                print(a % b)
 
             elif option == "6":
                 print("\n EXPONENTIATION ")
                 print("Exponentiation is use to raise a number to a power.")
                 print("\nExample:")
-                print("answer = 2 ** 3")
+                print("a = 10")
+                print("b = 3")
+                print("print(a ** b)")
 
-                answer = 2 ** 3
+                a = 10
+                b = 3
 
                 print("\nOutput:")
-                print(answer)
+                print(a ** b)
 
             elif option == "7":
                 print("\n FLOOR DIVISION ")
                 print("Floor division is use to divide and round down.")
                 print("\nExample:")
-                print("answer = 10 // 3")
+                print("a = 10")
+                print("b = 3")
+                print("print(a // b)")
 
-                answer = 10 // 3
+                a = 10
+                b = 3
 
                 print("\nOutput:")
-                print(answer)
+                print(a // b)
 
             elif option == "8":
                 break
